@@ -2051,13 +2051,10 @@
     polished "^4.2.2"
     ts-dedent "^2.2.0"
 
-"@storybook/addon-links@^8.4.7":
-  version "8.6.18"
-  resolved "https://registry.npmjs.org/@storybook/addon-links/-/addon-links-8.6.18.tgz"
-  integrity sha512-FFlQcPRTgXoFZr2uawtf7lNc/ceIVRhU13BkJbJZKlil3+C8ORFDO1vnREzHje9JzeOWm/rzI0ay0RVetCcXzg==
-  dependencies:
-    "@storybook/global" "^5.0.0"
-    ts-dedent "^2.0.0"
+"@storybook/addon-links@^11.0.0":
+  version "11.1.0"
+  resolved "https://registry.yarnpkg.com/@storybook/addon-links/-/addon-links-11.1.0.tgz#d47828665246548a5676f302899f58ee9bf3da65"
+  integrity sha512-VmNRyTIe9LUTiFShSzntzihBPr7AIAe7AsRBY7yrqO/r4/XWYj0tgvZwqa2c6ypKPqjpq+UxcYNlaw05S9aBXQ==
 
 "@storybook/addon-measure@8.6.14":
   version "8.6.14"
